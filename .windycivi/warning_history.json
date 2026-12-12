@@ -10,5 +10,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-12": {
+    "warning_count": 256,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "03:53:59 WARNING openstates: No metainf for this bill. Aborting snag",
+      "03:53:59 WARNING openstates: No metainf for this bill. Aborting snag",
+      "03:53:59 WARNING openstates: No metainf for this bill. Aborting snag"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
